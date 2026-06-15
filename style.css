@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: linear-gradient(135deg,#284B63,#3C6E71);
+    padding:1rem;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    background-color:white;
+    padding:2rem;
+    border-radius:1.2rem;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:1.5rem;
+    color:#284B63;
+    font-size:1.8rem;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:1.2rem;
+}
+
+.amount p,
+.from p,
+.to p{
+    margin-bottom:0.5rem;
+    font-size:0.95rem;
+    font-weight:600;
+    color:#444;
+}
+
+form input{
+    width:100%;
+    height:3rem;
+    border:1px solid #dcdcdc;
+    border-radius:0.75rem;
+    padding:0 1rem;
+    font-size:1rem;
+    transition:0.3s;
+}
+
+form input:focus{
+    border-color:#284B63;
+    box-shadow:0 0 8px rgba(40,75,99,0.2);
+}
+
+.dropdowns{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+}
+
+.from,
+.to{
+    flex:1;
+}
+
+.select-container{
+    display:flex;
+    align-items:center;
+    border:1px solid #dcdcdc;
+    border-radius:0.75rem;
+    padding:0.5rem 0.8rem;
+    gap:0.6rem;
+    background:#f9f9f9;
+}
+
+.select-container img{
+    width:2rem;
+    height:2rem;
+    object-fit:cover;
+}
+
+.select-container select{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:1rem;
+    cursor:pointer;
+}
+
+.dropdowns i{
+    margin-top:1.5rem;
+    font-size:1.2rem;
+    color:#284B63;
+    background:#eef4f6;
+    padding:0.8rem;
+    border-radius:50%;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.dropdowns i:hover{
+    transform:rotate(180deg);
+    background:#284B63;
+    color:white;
+}
+
+.msg{
+    text-align:center;
+    background:#eef4f6;
+    padding:0.9rem;
+    border-radius:0.75rem;
+    color:#284B63;
+    font-weight:600;
+}
+
+button{
+    width:100%;
+    height:3rem;
+    border:none;
+    border-radius:0.75rem;
+    background:#284B63;
+    color:white;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d3a4d;
+    transform:translateY(-2px);
+}
+
+/* Responsive Design */
+@media(max-width:480px){
+
+    .container{
+        padding:1.5rem;
+    }
+
+    .dropdowns{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .dropdowns i{
+        align-self:center;
+        transform:rotate(90deg);
+        margin:0;
+    }
+
+    .dropdowns i:hover{
+        transform:rotate(270deg);
+    }
+
+    .container h2{
+        font-size:1.5rem;
+    }
+}
